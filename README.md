@@ -29,7 +29,14 @@ This is **not** a first programming class: some prior experience with C++, Java,
 | 9 | Week 8 | Building a clock, part 1: designing a class | [Clock, part 1](slides/cis022%20week%208%20clock%20pt%201.pdf) |
 | 10 | Week 9 | Building a clock, part 2: `private`, accessors, constructors, and `this` | [Clock, part 2](slides/cis022%20week%209%20clock%20pt%202.pdf) |
 | 11 | Weeks 9–10 | Pointers, part 1: addresses, `new` and `delete`, and what `this` really is | [Pointers, part 1](slides/cis022%20week%209-10%20pointers%20pt%201.pdf) |
-| 12 | Weeks 12–13 | Turing machines: what they are, using the simulator, and puzzles | [Turing machines](slides/turing-machines-cis022.pdf) |
+| 12 | Week 11 | Pointers vs. references | [Pointers vs. references](slides/cis022_pointers_vs_references.pdf) |
+| 13 | Week 11 | Vectors and iterators, plus `unique_ptr` | [Vectors and iterators](slides/cis022_vectors_iterators_week_11.pdf) |
+| 14 | Week 12 | Operator overloading: teaching `Clock` and `Height` what `==`, `<` and `+` mean | [Operator overloading](slides/cis022_operator_overloading_clock_height.pdf) |
+| 15 | Weeks 12–13 | Turing machines: what they are, using the simulator, and puzzles | [Turing machines](slides/turing-machines-cis022.pdf) |
+| 16 | Week 14 | Recursion | [Recursion](slides/cis022_recursion_days_14-15.pdf) |
+| 17 | Week 16 | Templates: function templates and class templates | [Templates](slides/cis022_templates.pdf); optional extra: [template metaprogramming](slides/cis022_template_metaprogramming.pdf) |
+| 18 | Week 16 | Exceptions, destructors and `map`, plus the Turing machine project | [Exceptions and maps](slides/cis022_exceptions_destructors_maps.pdf) |
+| — | Reference | Finding memory leaks on Linux, Mac and Windows | [Finding memory leaks](slides/cis022_finding_memory_leaks.pdf) |
 
 New slides are added here as the semester goes on.
 
